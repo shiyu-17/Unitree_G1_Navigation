@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/xju_pnc/srv/xju_task.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/xju_pnc/srv/xju_task.js"
   "CMakeFiles/xju_pnc_generate_messages_nodejs"
 )
 

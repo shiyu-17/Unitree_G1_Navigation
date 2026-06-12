@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fk/Desktop/HongTu/G1Nav2D/src
+CMAKE_SOURCE_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fk/Desktop/HongTu/G1Nav2D/build
+CMAKE_BINARY_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/build
 
 # Utility rule file for rviz_generate_messages_eus.
 
@@ -63,10 +63,10 @@ ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/build: rviz_generate_mess
 .PHONY : ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/build
 
 ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/clean:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit && $(CMAKE_COMMAND) -P CMakeFiles/rviz_generate_messages_eus.dir/cmake_clean.cmake
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit && $(CMAKE_COMMAND) -P CMakeFiles/rviz_generate_messages_eus.dir/cmake_clean.cmake
 .PHONY : ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/clean
 
 ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/depend:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/fk/Desktop/HongTu/G1Nav2D/src /home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit /home/fk/Desktop/HongTu/G1Nav2D/build /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/unitree/Unitree_G1_Navigation/G1Nav2D/src /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit /home/unitree/Unitree_G1_Navigation/G1Nav2D/build /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : ros_map_edit/CMakeFiles/rviz_generate_messages_eus.dir/depend
 

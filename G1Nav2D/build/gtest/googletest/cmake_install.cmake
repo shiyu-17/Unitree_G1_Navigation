@@ -2,7 +2,7 @@
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/fk/Desktop/HongTu/G1Nav2D/install")
+  set(CMAKE_INSTALL_PREFIX "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

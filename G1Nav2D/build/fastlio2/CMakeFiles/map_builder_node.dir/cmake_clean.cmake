@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/fastlio/map_builder_node"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/fastlio/map_builder_node.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/fastlio/map_builder_node"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/fastlio/map_builder_node.pdb"
   "CMakeFiles/map_builder_node.dir/include/ikd-Tree/ikd_Tree.cpp.o"
   "CMakeFiles/map_builder_node.dir/src/commons.cpp.o"
   "CMakeFiles/map_builder_node.dir/src/lio_builder/imu_processor.cpp.o"

@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear.pdb"
   "CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o"
 )
 

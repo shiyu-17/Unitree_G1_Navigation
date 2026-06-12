@@ -1,7 +1,7 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2/manifest.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2/msg/CustomMsg.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2/msg/CustomPoint.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2/manifest.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2/msg/CustomMsg.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2/msg/CustomPoint.l"
   "CMakeFiles/livox_ros_driver2_generate_messages_eus"
 )
 

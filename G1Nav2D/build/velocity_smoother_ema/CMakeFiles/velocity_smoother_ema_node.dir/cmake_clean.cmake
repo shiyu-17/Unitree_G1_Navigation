@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node.pdb"
   "CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o"
 )
 

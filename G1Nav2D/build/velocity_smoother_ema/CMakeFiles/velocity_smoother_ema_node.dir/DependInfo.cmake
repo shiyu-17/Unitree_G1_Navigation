@@ -4,7 +4,7 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp" "/home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp" "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
@@ -17,7 +17,7 @@ set(CMAKE_TARGET_DEFINITIONS_CXX
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema/include"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema/include"
   "/opt/ros/noetic/include"
   "/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp"
   )

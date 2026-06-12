@@ -1,8 +1,8 @@
-# Install script for directory: /home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit
+# Install script for directory: /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/fk/Desktop/HongTu/G1Nav2D/install")
+  set(CMAKE_INSTALL_PREFIX "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,18 +38,54 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_edit.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/srv" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/srv/SignalPoseNav.srv")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_edit-msg-paths.cmake")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/ros_map_edit")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/ros_map_edit")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/common-lisp/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/ros_map_edit")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/gennodejs/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/ros_map_edit")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/ros_map_edit")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/ros_map_edit")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_edit.pc")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_edit-msg-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/cmake" TYPE FILE FILES
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_editConfig.cmake"
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_editConfig-version.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_editConfig.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/catkin_generated/installspace/ros_map_editConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/package.xml")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -59,12 +95,12 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libros_map_edit.so"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE SHARED_LIBRARY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/libros_map_edit.so")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE SHARED_LIBRARY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/libros_map_edit.so")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libros_map_edit.so" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libros_map_edit.so")
     file(RPATH_CHANGE
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libros_map_edit.so"
-         OLD_RPATH "/opt/ros/noetic/lib:"
+         OLD_RPATH "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib:/opt/ros/noetic/lib:"
          NEW_RPATH "")
     if(CMAKE_INSTALL_DO_STRIP)
       execute_process(COMMAND "/usr/bin/strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libros_map_edit.so")
@@ -76,26 +112,26 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/ros_map_edit" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/include/ros_map_edit/" FILES_MATCHING REGEX "/[^/]*\\.h$" REGEX "/\\.svn$" EXCLUDE)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/ros_map_edit" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/include/ros_map_edit/" FILES_MATCHING REGEX "/[^/]*\\.h$" REGEX "/\\.svn$" EXCLUDE)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/plugin_description.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/plugin_description.xml")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/icons" TYPE DIRECTORY OPTIONAL FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/icons/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/icons" TYPE DIRECTORY OPTIONAL FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/icons/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/launch" TYPE DIRECTORY OPTIONAL FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/launch/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/launch" TYPE DIRECTORY OPTIONAL FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/launch/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/config" TYPE DIRECTORY OPTIONAL FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/config/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/config" TYPE DIRECTORY OPTIONAL FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/config/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/maps" TYPE DIRECTORY OPTIONAL FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/maps/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ros_map_edit/maps" TYPE DIRECTORY OPTIONAL FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/maps/")
 endif()
 

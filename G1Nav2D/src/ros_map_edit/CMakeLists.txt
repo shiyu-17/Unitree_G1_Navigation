@@ -8,6 +8,7 @@ add_compile_options(-std=c++14)
 ## if COMPONENTS list like find_package(catkin REQUIRED COMPONENTS xyz)
 ## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
+  message_generation
   nav_msgs
   roscpp
   rospy
@@ -70,11 +71,10 @@ find_package(OpenCV REQUIRED)
 # )
 
 ## Generate services in the 'srv' folder
-# add_service_files(
-#   FILES
-#   Service1.srv
-#   Service2.srv
-# )
+add_service_files(
+  FILES
+  SignalPoseNav.srv
+)
 
 ## Generate actions in the 'action' folder
 # add_action_files(
@@ -84,10 +84,10 @@ find_package(OpenCV REQUIRED)
 # )
 
 ## Generate added messages and services with any dependencies listed here
-# generate_messages(
-#   DEPENDENCIES
-#   nav_msgs
-# )
+generate_messages(
+  DEPENDENCIES
+  std_msgs
+)
 
 ################################################
 ## Declare ROS dynamic reconfigure parameters ##
@@ -121,7 +121,7 @@ find_package(OpenCV REQUIRED)
 catkin_package(
   INCLUDE_DIRS include
   LIBRARIES ${PROJECT_NAME}
-  CATKIN_DEPENDS nav_msgs roscpp rospy rviz geometry_msgs visualization_msgs std_msgs tf2 tf2_ros tf2_geometry_msgs interactive_markers map_server cv_bridge
+  CATKIN_DEPENDS message_runtime nav_msgs roscpp rospy rviz geometry_msgs visualization_msgs std_msgs tf2 tf2_ros tf2_geometry_msgs interactive_markers map_server cv_bridge
 #  DEPENDS system_lib
 )
 

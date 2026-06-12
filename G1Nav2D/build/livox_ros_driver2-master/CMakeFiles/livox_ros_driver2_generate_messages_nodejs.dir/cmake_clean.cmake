@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/livox_ros_driver2/msg/CustomMsg.js"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/livox_ros_driver2/msg/CustomPoint.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/livox_ros_driver2/msg/CustomMsg.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/livox_ros_driver2/msg/CustomPoint.js"
   "CMakeFiles/livox_ros_driver2_generate_messages_nodejs"
 )
 

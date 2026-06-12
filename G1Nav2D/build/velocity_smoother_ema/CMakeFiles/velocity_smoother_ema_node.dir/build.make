@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fk/Desktop/HongTu/G1Nav2D/src
+CMAKE_SOURCE_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fk/Desktop/HongTu/G1Nav2D/build
+CMAKE_BINARY_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/build
 
 # Include any dependencies generated for this target.
 include velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/depend.make
@@ -58,17 +58,17 @@ include velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/progress
 include velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/flags.make
 
 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/flags.make
-velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o: /home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o -c /home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp
+velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o: /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o"
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o -c /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp
 
 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.i"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp > CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.i
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp > CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.i
 
 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.s"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp -o CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.s
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema/src/velocity_smoother_ema.cpp -o CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.s
 
 # Object files for target velocity_smoother_ema_node
 velocity_smoother_ema_node_OBJECTS = \
@@ -77,39 +77,39 @@ velocity_smoother_ema_node_OBJECTS = \
 # External object files for target velocity_smoother_ema_node
 velocity_smoother_ema_node_EXTERNAL_OBJECTS =
 
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libroscpp.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libpthread.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libboost_chrono.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librosconsole.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librosconsole_log4cxx.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librosconsole_backend_interface.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/liblog4cxx.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libboost_regex.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libroscpp_serialization.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libxmlrpcpp.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librostime.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libboost_date_time.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libcpp_common.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable /home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/velocity_smoother_ema_node.dir/link.txt --verbose=$(VERBOSE)
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libroscpp.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libpthread.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libboost_chrono.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libboost_filesystem.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librosconsole.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librosconsole_log4cxx.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librosconsole_backend_interface.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/liblog4cxx.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libboost_regex.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libroscpp_serialization.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libxmlrpcpp.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/librostime.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libboost_date_time.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /opt/ros/noetic/lib/libcpp_common.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libboost_system.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libboost_thread.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.0.4
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node"
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/velocity_smoother_ema_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build: /home/fk/Desktop/HongTu/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node
+velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/velocity_smoother_ema/velocity_smoother_ema_node
 
 .PHONY : velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build
 
 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/clean:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema && $(CMAKE_COMMAND) -P CMakeFiles/velocity_smoother_ema_node.dir/cmake_clean.cmake
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema && $(CMAKE_COMMAND) -P CMakeFiles/velocity_smoother_ema_node.dir/cmake_clean.cmake
 .PHONY : velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/clean
 
 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/depend:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/fk/Desktop/HongTu/G1Nav2D/src /home/fk/Desktop/HongTu/G1Nav2D/src/velocity_smoother_ema /home/fk/Desktop/HongTu/G1Nav2D/build /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/unitree/Unitree_G1_Navigation/G1Nav2D/src /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/velocity_smoother_ema /home/unitree/Unitree_G1_Navigation/G1Nav2D/build /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/depend
 

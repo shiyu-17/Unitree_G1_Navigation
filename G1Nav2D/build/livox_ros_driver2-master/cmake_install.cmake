@@ -1,8 +1,8 @@
-# Install script for directory: /home/fk/Desktop/HongTu/G1Nav2D/src/livox_ros_driver2-master
+# Install script for directory: /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/livox_ros_driver2-master
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/fk/Desktop/HongTu/G1Nav2D/install")
+  set(CMAKE_INSTALL_PREFIX "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -39,56 +39,56 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/msg" TYPE FILE FILES
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/livox_ros_driver2-master/msg/CustomPoint.msg"
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/livox_ros_driver2-master/msg/CustomMsg.msg"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/livox_ros_driver2-master/msg/CustomPoint.msg"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/livox_ros_driver2-master/msg/CustomMsg.msg"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/cmake" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2-msg-paths.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2-msg-paths.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/livox_ros_driver2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/livox_ros_driver2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/livox_ros_driver2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/common-lisp/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/livox_ros_driver2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/common-lisp/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/livox_ros_driver2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/gennodejs/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/livox_ros_driver2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/gennodejs/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/livox_ros_driver2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/livox_ros_driver2")
+  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/livox_ros_driver2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/livox_ros_driver2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/livox_ros_driver2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/cmake" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2-msg-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2-msg-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/cmake" TYPE FILE FILES
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2Config.cmake"
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2Config-version.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2Config.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/livox_ros_driver2-master/catkin_generated/installspace/livox_ros_driver2Config-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/livox_ros_driver2-master/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/livox_ros_driver2-master/package.xml")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -98,12 +98,12 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2/livox_ros_driver2_node"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2" TYPE EXECUTABLE FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/livox_ros_driver2/livox_ros_driver2_node")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2" TYPE EXECUTABLE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/livox_ros_driver2/livox_ros_driver2_node")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2/livox_ros_driver2_node" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2/livox_ros_driver2_node")
     file(RPATH_CHANGE
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2/livox_ros_driver2_node"
-         OLD_RPATH "/opt/ros/noetic/lib:"
+         OLD_RPATH "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib:/opt/ros/noetic/lib:"
          NEW_RPATH "")
     if(CMAKE_INSTALL_DO_STRIP)
       execute_process(COMMAND "/usr/bin/strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/livox_ros_driver2/livox_ros_driver2_node")
@@ -112,6 +112,6 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/launch_ROS1" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/livox_ros_driver2-master/launch_ROS1/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/livox_ros_driver2/launch_ROS1" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/livox_ros_driver2-master/launch_ROS1/")
 endif()
 

@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/MapConvert.lisp"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SaveMap.lisp"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamHold.lisp"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamReLoc.lisp"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamRelocCheck.lisp"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamStart.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/MapConvert.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SaveMap.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamHold.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamReLoc.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamRelocCheck.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio/srv/SlamStart.lisp"
   "CMakeFiles/fastlio_generate_messages_lisp"
 )
 

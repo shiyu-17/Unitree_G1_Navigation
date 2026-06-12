@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/livox_ros_driver2/msg/CustomMsg.lisp"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/livox_ros_driver2/msg/CustomPoint.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/livox_ros_driver2/msg/CustomMsg.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/livox_ros_driver2/msg/CustomPoint.lisp"
   "CMakeFiles/livox_ros_driver2_generate_messages_lisp"
 )
 

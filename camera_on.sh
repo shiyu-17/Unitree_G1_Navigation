@@ -1,0 +1,1 @@
+env -u ROS_HOSTNAME ROS_MASTER_URI=http://192.168.1.103:11311 ROS_IP=192.168.1.103 python3 G1Nav2D/src/ros_map_edit/scripts/capture_d455_tum_rgbd.py   --ros-publish --no-save --until-q   --color-topic /d455/color/image_raw   --depth-topic /d455/aligned_depth_to_color/image_raw   --camera-info-topic /d455/color/camera_info   --frame-id d455_color_optical_frame

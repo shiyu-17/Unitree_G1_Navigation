@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/fastlio/temp_node"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/fastlio/temp_node.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/fastlio/temp_node"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/fastlio/temp_node.pdb"
   "CMakeFiles/temp_node.dir/include/ikd-Tree/ikd_Tree.cpp.o"
   "CMakeFiles/temp_node.dir/src/commons.cpp.o"
   "CMakeFiles/temp_node.dir/src/lio_builder/imu_processor.cpp.o"

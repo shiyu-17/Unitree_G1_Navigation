@@ -1,4 +1,4 @@
-prefix=/home/fk/Desktop/HongTu/G1Nav2D/install
+prefix=/home/unitree/Unitree_G1_Navigation/G1Nav2D/install
 
 Name: pointcloud_to_laserscan
 Description: Description of pointcloud_to_laserscan

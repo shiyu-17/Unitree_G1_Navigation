@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/local2map_odom"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/local2map_odom.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/local2map_odom"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/local2map_odom.pdb"
   "CMakeFiles/local2map_odom.dir/src/local2map_odom.cpp.o"
 )
 

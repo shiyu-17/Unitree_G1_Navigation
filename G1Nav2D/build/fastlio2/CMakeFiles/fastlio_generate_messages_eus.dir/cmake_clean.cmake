@@ -1,11 +1,11 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/manifest.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/srv/MapConvert.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SaveMap.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamHold.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamReLoc.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamRelocCheck.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamStart.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/manifest.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/srv/MapConvert.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SaveMap.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamHold.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamReLoc.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamRelocCheck.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio/srv/SlamStart.l"
   "CMakeFiles/fastlio_generate_messages_eus"
 )
 

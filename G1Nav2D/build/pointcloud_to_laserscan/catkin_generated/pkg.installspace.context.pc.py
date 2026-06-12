@@ -4,5 +4,5 @@ PROJECT_PKG_CONFIG_INCLUDE_DIRS = "${prefix}/include".split(';') if "${prefix}/i
 PROJECT_CATKIN_DEPENDS = "roscpp;message_filters;nodelet;sensor_msgs;tf2;tf2_ros".replace(';', ' ')
 PKG_CONFIG_LIBRARIES_WITH_PREFIX = "-lpointcloud_to_laserscan".split(';') if "-lpointcloud_to_laserscan" != "" else []
 PROJECT_NAME = "pointcloud_to_laserscan"
-PROJECT_SPACE_DIR = "/home/fk/Desktop/HongTu/G1Nav2D/install"
+PROJECT_SPACE_DIR = "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install"
 PROJECT_VERSION = "1.4.0"

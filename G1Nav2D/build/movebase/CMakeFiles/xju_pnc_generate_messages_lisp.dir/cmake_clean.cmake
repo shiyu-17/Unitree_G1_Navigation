@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/xju_pnc/srv/xju_task.lisp"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/xju_pnc/srv/xju_task.lisp"
   "CMakeFiles/xju_pnc_generate_messages_lisp"
 )
 

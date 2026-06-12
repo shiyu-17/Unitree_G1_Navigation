@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/manifest.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathAction.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathActionFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathActionGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathActionResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/ExePathResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathAction.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathActionFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathActionGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathActionResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/GetPathResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseAction.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseActionFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseActionGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseActionResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/MoveBaseResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryAction.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryActionFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryActionGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryActionResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryFeedback.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryGoal.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/msg/RecoveryResult.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/srv/CheckPath.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/srv/CheckPoint.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/mbf_msgs/srv/CheckPose.l"
+  "CMakeFiles/mbf_msgs_generate_messages_eus"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/mbf_msgs_generate_messages_eus.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,7 +1,7 @@
 # generated from genmsg/cmake/pkg-genmsg.context.in
 
 messages_str = ""
-services_str = "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamReLoc.srv;/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SaveMap.srv;/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/MapConvert.srv;/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamHold.srv;/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamStart.srv;/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamRelocCheck.srv"
+services_str = "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamReLoc.srv;/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SaveMap.srv;/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/MapConvert.srv;/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamHold.srv;/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamStart.srv;/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamRelocCheck.srv"
 pkg_name = "fastlio"
 dependencies_str = "std_msgs"
 langs = "gencpp;geneus;genlisp;gennodejs;genpy"

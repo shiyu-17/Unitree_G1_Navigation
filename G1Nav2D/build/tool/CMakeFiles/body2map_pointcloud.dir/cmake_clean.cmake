@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/body2map_pointcloud"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/body2map_pointcloud.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/body2map_pointcloud"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/body2map_pointcloud.pdb"
   "CMakeFiles/body2map_pointcloud.dir/src/body2map_pointcloud.cpp.o"
 )
 

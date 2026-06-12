@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/robot_around_pointcloud"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/robot_around_pointcloud.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/robot_around_pointcloud"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/robot_around_pointcloud.pdb"
   "CMakeFiles/robot_around_pointcloud.dir/src/robot_around_pointcloud.cpp.o"
 )
 

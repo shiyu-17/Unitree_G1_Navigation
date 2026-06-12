@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/tool/manifest.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/tool/manifest.l"
   "CMakeFiles/tool_generate_messages_eus"
 )
 

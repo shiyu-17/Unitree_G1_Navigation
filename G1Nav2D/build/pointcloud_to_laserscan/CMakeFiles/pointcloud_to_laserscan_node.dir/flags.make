@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_FLAGS = -O3 -DNDEBUG  
 
-CXX_DEFINES = -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\"pointcloud_to_laserscan\"
+CXX_DEFINES = -DBOOST_ALL_NO_LIB -DBOOST_ATOMIC_DYN_LINK -DBOOST_SYSTEM_DYN_LINK -DBOOST_THREAD_DYN_LINK -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\"pointcloud_to_laserscan\"
 
-CXX_INCLUDES = -I/home/fk/Desktop/HongTu/G1Nav2D/src/pointcloud_to_laserscan/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/eigen3 
+CXX_INCLUDES = -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/pointcloud_to_laserscan/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_msgs/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_ros/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_sensor_msgs/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/eigen3 
 

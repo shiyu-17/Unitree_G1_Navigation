@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/downsample_pointcloud"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/downsample_pointcloud.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/downsample_pointcloud"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/downsample_pointcloud.pdb"
   "CMakeFiles/downsample_pointcloud.dir/src/downsample_pointcloud.cpp.o"
 )
 

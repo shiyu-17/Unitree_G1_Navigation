@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/MapConvert.js"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SaveMap.js"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamHold.js"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamReLoc.js"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamRelocCheck.js"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamStart.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/MapConvert.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SaveMap.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamHold.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamReLoc.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamRelocCheck.js"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio/srv/SlamStart.js"
   "CMakeFiles/fastlio_generate_messages_nodejs"
 )
 

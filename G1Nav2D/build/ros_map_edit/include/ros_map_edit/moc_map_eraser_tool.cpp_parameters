@@ -1,4 +1,11 @@
--I/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_ros/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_msgs/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_geometry_msgs/include
+-I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/navigation/map_server/include
 -I/opt/ros/noetic/include
 -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp
 -I/usr/include
@@ -13,5 +20,5 @@
 -DROS_PACKAGE_NAME="ros_map_edit"
 -DROSCONSOLE_BACKEND_LOG4CXX
 -o
-/home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/include/ros_map_edit/moc_map_eraser_tool.cpp
-/home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit/include/ros_map_edit/map_eraser_tool.h
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/include/ros_map_edit/moc_map_eraser_tool.cpp
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit/include/ros_map_edit/map_eraser_tool.h

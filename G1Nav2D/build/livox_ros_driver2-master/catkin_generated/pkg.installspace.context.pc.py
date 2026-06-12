@@ -4,5 +4,5 @@ PROJECT_PKG_CONFIG_INCLUDE_DIRS = "${prefix}/include".split(';') if "${prefix}/i
 PROJECT_CATKIN_DEPENDS = "roscpp;rospy;std_msgs;message_runtime;pcl_ros".replace(';', ' ')
 PKG_CONFIG_LIBRARIES_WITH_PREFIX = "".split(';') if "" != "" else []
 PROJECT_NAME = "livox_ros_driver2"
-PROJECT_SPACE_DIR = "/home/fk/Desktop/HongTu/G1Nav2D/install"
+PROJECT_SPACE_DIR = "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install"
 PROJECT_VERSION = "1.0.0"

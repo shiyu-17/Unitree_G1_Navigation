@@ -67,14 +67,14 @@ set(ros_map_edit_CONFIG_INCLUDED TRUE)
 
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
-  set(ros_map_edit_SOURCE_PREFIX /home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit)
-  set(ros_map_edit_DEVEL_PREFIX /home/fk/Desktop/HongTu/G1Nav2D/devel)
+  set(ros_map_edit_SOURCE_PREFIX /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit)
+  set(ros_map_edit_DEVEL_PREFIX /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel)
   set(ros_map_edit_INSTALL_PREFIX "")
   set(ros_map_edit_PREFIX ${ros_map_edit_DEVEL_PREFIX})
 else()
   set(ros_map_edit_SOURCE_PREFIX "")
   set(ros_map_edit_DEVEL_PREFIX "")
-  set(ros_map_edit_INSTALL_PREFIX /home/fk/Desktop/HongTu/G1Nav2D/install)
+  set(ros_map_edit_INSTALL_PREFIX /home/unitree/Unitree_G1_Navigation/G1Nav2D/install)
   set(ros_map_edit_PREFIX ${ros_map_edit_INSTALL_PREFIX})
 endif()
 
@@ -118,7 +118,7 @@ endif()
 
 set(libraries "ros_map_edit")
 foreach(library ${libraries})
-  # keep build configuration keywords, generator expressions, target names, and absolute libraries as-is
+  # keep build configuration keywords, target names and absolute libraries as-is
   if("${library}" MATCHES "^(debug|optimized|general)$")
     list(APPEND ros_map_edit_LIBRARIES ${library})
   elseif(${library} MATCHES "^-l")
@@ -146,8 +146,6 @@ foreach(library ${libraries})
       target_link_options("${interface_target_name}" INTERFACE "${library}")
     endif()
     list(APPEND ros_map_edit_LIBRARIES "${interface_target_name}")
-  elseif(${library} MATCHES "^\\$<")
-    list(APPEND ros_map_edit_LIBRARIES ${library})
   elseif(TARGET ${library})
     list(APPEND ros_map_edit_LIBRARIES ${library})
   elseif(IS_ABSOLUTE ${library})
@@ -156,7 +154,7 @@ foreach(library ${libraries})
     set(lib_path "")
     set(lib "${library}-NOTFOUND")
     # since the path where the library is found is returned we have to iterate over the paths manually
-    foreach(path /home/fk/Desktop/HongTu/G1Nav2D/install/lib;/opt/ros/noetic/lib)
+    foreach(path /home/unitree/Unitree_G1_Navigation/G1Nav2D/install/lib;/opt/ros/noetic/lib)
       find_library(lib ${library}
         PATHS ${path}
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH)
@@ -179,7 +177,7 @@ foreach(library ${libraries})
   endif()
 endforeach()
 
-set(ros_map_edit_EXPORTED_TARGETS "")
+set(ros_map_edit_EXPORTED_TARGETS "ros_map_edit_generate_messages_cpp;ros_map_edit_generate_messages_eus;ros_map_edit_generate_messages_lisp;ros_map_edit_generate_messages_nodejs;ros_map_edit_generate_messages_py")
 # create dummy targets for exported code generation targets to make life of users easier
 foreach(t ${ros_map_edit_EXPORTED_TARGETS})
   if(NOT TARGET ${t})
@@ -187,7 +185,7 @@ foreach(t ${ros_map_edit_EXPORTED_TARGETS})
   endif()
 endforeach()
 
-set(depends "nav_msgs;roscpp;rospy;rviz;geometry_msgs;visualization_msgs;std_msgs;tf2;tf2_ros;tf2_geometry_msgs;interactive_markers;map_server;cv_bridge")
+set(depends "message_runtime;nav_msgs;roscpp;rospy;rviz;geometry_msgs;visualization_msgs;std_msgs;tf2;tf2_ros;tf2_geometry_msgs;interactive_markers;map_server;cv_bridge")
 foreach(depend ${depends})
   string(REPLACE " " ";" depend_list ${depend})
   # the package name of the dependency must be kept in a unique variable so that it is not overwritten in recursive calls
@@ -216,7 +214,7 @@ foreach(depend ${depends})
   _list_append_deduplicate(ros_map_edit_EXPORTED_TARGETS ${${ros_map_edit_dep}_EXPORTED_TARGETS})
 endforeach()
 
-set(pkg_cfg_extras "")
+set(pkg_cfg_extras "ros_map_edit-msg-extras.cmake")
 foreach(extra ${pkg_cfg_extras})
   if(NOT IS_ABSOLUTE ${extra})
     set(extra ${ros_map_edit_DIR}/${extra})

@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/xju_pnc/manifest.l"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/xju_pnc/srv/xju_task.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/xju_pnc/manifest.l"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/xju_pnc/srv/xju_task.l"
   "CMakeFiles/xju_pnc_generate_messages_eus"
 )
 

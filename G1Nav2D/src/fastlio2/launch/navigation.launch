@@ -1,18 +1,24 @@
 <launch>
+    <arg name="rviz" default="true" />
+    <arg name="map_yaml" default="/home/unitree/hri.yaml" />
+    <arg name="map_pcd" default="/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/PCD/map.pcd" />
+    <arg name="ground_map_pcd" default="/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/PCD/ground_map.pcd" />
+    <arg name="poses_json_file" default="/home/unitree/Unitree_G1_Navigation/hri_point.json" />
+
     <node pkg="tf" type="static_transform_publisher" name="base_to_body" args="0.0 0 0.0 3.1416 3.1416 0 /body /base_link 1" /> 
     <include file="$(find livox_ros_driver2)/launch_ROS1/msg_MID360.launch">
     </include> 
     <rosparam command="load" file="$(find fastlio)/config/localize.yaml" />
     <node pkg="fastlio" type="localizer_node" name="localizer_node" output="screen"/>
     <node pkg="fastlio" type="slam_reloc.py" name="slam_reloc" output="screen">
-        <param name="pcd_path" value="/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/PCD/map.pcd" />
+        <param name="pcd_path" value="$(arg map_pcd)" />
     </node>
     <include file="$(find fastlio)/launch/gridmap_load.launch">
-            <arg name="2dmap_file" default="/home/fk/Desktop/HongTu/maps/house2.yaml" />
+            <arg name="2dmap_file" value="$(arg map_yaml)" />
             <arg name="rviz" value="false"/>
     </include>
     <include file="$(find tool)/launch/downsample_pointcloud.launch">
-        <arg name="pcd_file" value="/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/PCD/ground_map.pcd"/>
+        <arg name="pcd_file" value="$(arg ground_map_pcd)"/>
     </include>
 
     <include file="$(find xju_pnc)/launch/move_base.launch" />
@@ -25,5 +31,26 @@
 
     <include file="$(find velocity_smoother_ema)/launch/velocity_smoother_ema.launch">
     </include>
-    <node launch-prefix="nice" pkg="rviz" type="rviz" name="rviz" args="-d $(find fastlio)/rviz/localize.rviz" />
+
+    <node pkg="ros_map_edit" type="save_pose.py" name="pose_saver" output="screen">
+        <param name="map_file" value="$(arg map_yaml)" />
+        <param name="poses_json_file" value="$(arg poses_json_file)" />
+        <param name="max_pose_slots" value="10" />
+    </node>
+
+    <node pkg="ros_map_edit" type="signal_pose_nav_service.py" name="signal_pose_nav_service" output="screen">
+        <param name="map_file" value="$(arg map_yaml)" />
+        <param name="poses_json_file" value="$(arg poses_json_file)" />
+        <param name="service_name" value="/signal_pose_nav_service" />
+        <param name="signal_topic" value="/signal_pose_nav" />
+        <param name="patrol_enabled_on_start" value="false" />
+        <param name="audio_enabled" value="true" />
+        <param name="audio_network_interface" value="eth1" />
+        <param name="audio_speaker_id" value="0" />
+        <param name="audio_volume" value="85" />
+        <param name="goal_xy_tolerance" value="0.45" />
+        <param name="goal_yaw_tolerance" value="0.55" />
+    </node>
+
+    <node if="$(arg rviz)" launch-prefix="nice" pkg="rviz" type="rviz" name="rviz" args="-d $(find fastlio)/rviz/localize.rviz" />
 </launch>

@@ -1,7 +1,7 @@
 # generated from genmsg/cmake/pkg-genmsg.context.in
 
 messages_str = ""
-services_str = "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv"
+services_str = "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv"
 pkg_name = "xju_pnc"
 dependencies_str = ""
 langs = "gencpp;geneus;genlisp;gennodejs;genpy"

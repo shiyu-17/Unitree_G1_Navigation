@@ -48,10 +48,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fk/Desktop/HongTu/G1Nav2D/src
+CMAKE_SOURCE_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fk/Desktop/HongTu/G1Nav2D/build
+CMAKE_BINARY_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -115,8 +115,8 @@ rebuild_cache/fast: rebuild_cache
 
 # Special rule for the target edit_cache
 edit_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "No interactive CMake dialog available..."
-	/usr/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake cache editor..."
+	/usr/bin/cmake-gui -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -137,14 +137,14 @@ test/fast: test
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles /home/fk/Desktop/HongTu/G1Nav2D/build/velocity_smoother_ema/CMakeFiles/progress.marks
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles 0
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/velocity_smoother_ema/CMakeFiles/progress.marks
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/clean
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/clean
 .PHONY : clean
 
 # The main clean target
@@ -154,22 +154,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/preinstall
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/preinstall
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/rule:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/rule
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f CMakeFiles/Makefile2 velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/rule
 .PHONY : velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/rule
 
 # Convenience name for target.
@@ -179,7 +179,7 @@ velocity_smoother_ema_node: velocity_smoother_ema/CMakeFiles/velocity_smoother_e
 
 # fast build rule for target.
 velocity_smoother_ema_node/fast:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build
 .PHONY : velocity_smoother_ema_node/fast
 
 src/velocity_smoother_ema.o: src/velocity_smoother_ema.cpp.o
@@ -188,7 +188,7 @@ src/velocity_smoother_ema.o: src/velocity_smoother_ema.cpp.o
 
 # target to build an object file
 src/velocity_smoother_ema.cpp.o:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.o
 .PHONY : src/velocity_smoother_ema.cpp.o
 
 src/velocity_smoother_ema.i: src/velocity_smoother_ema.cpp.i
@@ -197,7 +197,7 @@ src/velocity_smoother_ema.i: src/velocity_smoother_ema.cpp.i
 
 # target to preprocess a source file
 src/velocity_smoother_ema.cpp.i:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.i
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.i
 .PHONY : src/velocity_smoother_ema.cpp.i
 
 src/velocity_smoother_ema.s: src/velocity_smoother_ema.cpp.s
@@ -206,7 +206,7 @@ src/velocity_smoother_ema.s: src/velocity_smoother_ema.cpp.s
 
 # target to generate assembly for a file
 src/velocity_smoother_ema.cpp.s:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.s
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(MAKE) -f velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/build.make velocity_smoother_ema/CMakeFiles/velocity_smoother_ema_node.dir/src/velocity_smoother_ema.cpp.s
 .PHONY : src/velocity_smoother_ema.cpp.s
 
 # Help Target
@@ -237,6 +237,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

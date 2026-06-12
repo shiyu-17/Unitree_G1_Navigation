@@ -1,0 +1,8 @@
+prefix=/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel
+
+Name: mbf_abstract_core
+Description: Description of mbf_abstract_core
+Version: 0.3.2
+Cflags: -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/move_base_flex/mbf_abstract_core/include
+Libs: -L${prefix}/lib 
+Requires: std_msgs geometry_msgs

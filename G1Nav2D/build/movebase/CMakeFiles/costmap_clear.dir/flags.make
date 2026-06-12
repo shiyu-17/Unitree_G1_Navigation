@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_FLAGS = -O3 -DNDEBUG   -std=c++17
 
-CXX_DEFINES = -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\"xju_pnc\"
+CXX_DEFINES = -DBOOST_ALL_NO_LIB -DBOOST_ATOMIC_DYN_LINK -DBOOST_SYSTEM_DYN_LINK -DBOOST_THREAD_DYN_LINK -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\"xju_pnc\"
 
-CXX_INCLUDES = -I/home/fk/Desktop/HongTu/G1Nav2D/devel/include -I/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/include/xju_pnc -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/eigen3 
+CXX_INCLUDES = -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/include/xju_pnc -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/navigation/costmap_2d/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_ros/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/geometry2/tf2_msgs/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/navigation/voxel_grid/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/eigen3 
 

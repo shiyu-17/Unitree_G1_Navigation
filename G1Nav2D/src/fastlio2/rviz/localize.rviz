@@ -34,14 +34,8 @@ Panels:
     Name: Time
     SyncMode: 0
     SyncSource: global_filtered_cloud
-  - Class: interactive_goal_panel::InteractiveGoalPanel
-    Name: InteractiveGoalPanel
-  - Class: map_edit_rviz_plugin::MapEditPanel
+  - Class: ros_map_edit/MapEditPanel
     Name: MapEditPanel
-  - Class: map_edit_rviz_plugin::MapEditPanel
-    Name: MapEditPanel
-  - Class: interactive_goal_panel::InteractiveGoalPanel
-    Name: InteractiveGoalPanel
 Preferences:
   PromptSaveOnExit: true
 Toolbars:
@@ -347,6 +341,14 @@ Visualization Manager:
       Name: Marker
       Namespaces:
         {}
+      Queue Size: 100
+      Value: true
+    - Class: rviz/MarkerArray
+      Enabled: true
+      Marker Topic: /saved_poses_markers
+      Name: Saved Poses
+      Namespaces:
+        saved_poses: true
       Queue Size: 100
       Value: true
     - Alpha: 1

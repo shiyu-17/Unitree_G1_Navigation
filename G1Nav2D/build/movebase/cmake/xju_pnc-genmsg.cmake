@@ -17,9 +17,9 @@ add_custom_target(xju_pnc_generate_messages ALL)
 
 
 
-get_filename_component(_filename "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
+get_filename_component(_filename "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
 add_custom_target(_xju_pnc_generate_messages_check_deps_${_filename}
-  COMMAND ${CATKIN_ENV} ${PYTHON_EXECUTABLE} ${GENMSG_CHECK_DEPS_SCRIPT} "xju_pnc" "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" ""
+  COMMAND ${CATKIN_ENV} ${PYTHON_EXECUTABLE} ${GENMSG_CHECK_DEPS_SCRIPT} "xju_pnc" "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" ""
 )
 
 #
@@ -31,7 +31,7 @@ add_custom_target(_xju_pnc_generate_messages_check_deps_${_filename}
 
 ### Generating Services
 _generate_srv_cpp(xju_pnc
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv"
   "${MSG_I_FLAGS}"
   ""
   ${CATKIN_DEVEL_PREFIX}/${gencpp_INSTALL_DIR}/xju_pnc
@@ -49,7 +49,7 @@ add_custom_target(xju_pnc_generate_messages_cpp
 add_dependencies(xju_pnc_generate_messages xju_pnc_generate_messages_cpp)
 
 # add dependencies to all check dependencies targets
-get_filename_component(_filename "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
+get_filename_component(_filename "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
 add_dependencies(xju_pnc_generate_messages_cpp _xju_pnc_generate_messages_check_deps_${_filename})
 
 # target for backward compatibility
@@ -64,7 +64,7 @@ list(APPEND ${PROJECT_NAME}_EXPORTED_TARGETS xju_pnc_generate_messages_cpp)
 
 ### Generating Services
 _generate_srv_eus(xju_pnc
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv"
   "${MSG_I_FLAGS}"
   ""
   ${CATKIN_DEVEL_PREFIX}/${geneus_INSTALL_DIR}/xju_pnc
@@ -82,7 +82,7 @@ add_custom_target(xju_pnc_generate_messages_eus
 add_dependencies(xju_pnc_generate_messages xju_pnc_generate_messages_eus)
 
 # add dependencies to all check dependencies targets
-get_filename_component(_filename "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
+get_filename_component(_filename "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
 add_dependencies(xju_pnc_generate_messages_eus _xju_pnc_generate_messages_check_deps_${_filename})
 
 # target for backward compatibility
@@ -97,7 +97,7 @@ list(APPEND ${PROJECT_NAME}_EXPORTED_TARGETS xju_pnc_generate_messages_eus)
 
 ### Generating Services
 _generate_srv_lisp(xju_pnc
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv"
   "${MSG_I_FLAGS}"
   ""
   ${CATKIN_DEVEL_PREFIX}/${genlisp_INSTALL_DIR}/xju_pnc
@@ -115,7 +115,7 @@ add_custom_target(xju_pnc_generate_messages_lisp
 add_dependencies(xju_pnc_generate_messages xju_pnc_generate_messages_lisp)
 
 # add dependencies to all check dependencies targets
-get_filename_component(_filename "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
+get_filename_component(_filename "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
 add_dependencies(xju_pnc_generate_messages_lisp _xju_pnc_generate_messages_check_deps_${_filename})
 
 # target for backward compatibility
@@ -130,7 +130,7 @@ list(APPEND ${PROJECT_NAME}_EXPORTED_TARGETS xju_pnc_generate_messages_lisp)
 
 ### Generating Services
 _generate_srv_nodejs(xju_pnc
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv"
   "${MSG_I_FLAGS}"
   ""
   ${CATKIN_DEVEL_PREFIX}/${gennodejs_INSTALL_DIR}/xju_pnc
@@ -148,7 +148,7 @@ add_custom_target(xju_pnc_generate_messages_nodejs
 add_dependencies(xju_pnc_generate_messages xju_pnc_generate_messages_nodejs)
 
 # add dependencies to all check dependencies targets
-get_filename_component(_filename "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
+get_filename_component(_filename "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
 add_dependencies(xju_pnc_generate_messages_nodejs _xju_pnc_generate_messages_check_deps_${_filename})
 
 # target for backward compatibility
@@ -163,7 +163,7 @@ list(APPEND ${PROJECT_NAME}_EXPORTED_TARGETS xju_pnc_generate_messages_nodejs)
 
 ### Generating Services
 _generate_srv_py(xju_pnc
-  "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv"
   "${MSG_I_FLAGS}"
   ""
   ${CATKIN_DEVEL_PREFIX}/${genpy_INSTALL_DIR}/xju_pnc
@@ -181,7 +181,7 @@ add_custom_target(xju_pnc_generate_messages_py
 add_dependencies(xju_pnc_generate_messages xju_pnc_generate_messages_py)
 
 # add dependencies to all check dependencies targets
-get_filename_component(_filename "/home/fk/Desktop/HongTu/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
+get_filename_component(_filename "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/srv/xju_task.srv" NAME_WE)
 add_dependencies(xju_pnc_generate_messages_py _xju_pnc_generate_messages_check_deps_${_filename})
 
 # target for backward compatibility

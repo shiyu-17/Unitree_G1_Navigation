@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/livox_ros_driver2/CustomMsg.h"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/livox_ros_driver2/CustomPoint.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/livox_ros_driver2/CustomMsg.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/livox_ros_driver2/CustomPoint.h"
   "CMakeFiles/livox_ros_driver2_generate_messages_cpp"
 )
 

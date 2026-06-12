@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio/MapConvert.h"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio/SaveMap.h"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio/SlamHold.h"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio/SlamReLoc.h"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio/SlamRelocCheck.h"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio/SlamStart.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio/MapConvert.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio/SaveMap.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio/SlamHold.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio/SlamReLoc.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio/SlamRelocCheck.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio/SlamStart.h"
   "CMakeFiles/fastlio_generate_messages_cpp"
 )
 

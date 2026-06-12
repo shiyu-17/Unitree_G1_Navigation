@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/path2waypoint"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/path2waypoint.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/path2waypoint"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/path2waypoint.pdb"
   "CMakeFiles/path2waypoint.dir/src/path2waypoint.cpp.o"
 )
 

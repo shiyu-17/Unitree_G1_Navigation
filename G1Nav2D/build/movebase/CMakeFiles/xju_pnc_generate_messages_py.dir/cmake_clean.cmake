@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/xju_pnc/srv/__init__.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/xju_pnc/srv/_xju_task.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/xju_pnc/srv/__init__.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/xju_pnc/srv/_xju_task.py"
   "CMakeFiles/xju_pnc_generate_messages_py"
 )
 

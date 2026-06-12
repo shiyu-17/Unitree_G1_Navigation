@@ -1,0 +1,8 @@
+prefix=/home/unitree/Unitree_G1_Navigation/G1Nav2D/install
+
+Name: map_msgs
+Description: Description of map_msgs
+Version: 1.14.2
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: message_runtime nav_msgs sensor_msgs std_msgs

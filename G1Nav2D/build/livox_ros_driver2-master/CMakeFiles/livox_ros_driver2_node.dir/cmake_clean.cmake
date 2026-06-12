@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/livox_ros_driver2/livox_ros_driver2_node"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/livox_ros_driver2/livox_ros_driver2_node.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/livox_ros_driver2/livox_ros_driver2_node"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/livox_ros_driver2/livox_ros_driver2_node.pdb"
   "CMakeFiles/livox_ros_driver2_node.dir/src/call_back/lidar_common_callback.cpp.o"
   "CMakeFiles/livox_ros_driver2_node.dir/src/call_back/livox_lidar_callback.cpp.o"
   "CMakeFiles/livox_ros_driver2_node.dir/src/comm/cache_index.cpp.o"

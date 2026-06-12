@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathAction.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathActionFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathActionGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathActionResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_ExePathResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathAction.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathActionFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathActionGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathActionResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_GetPathResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseAction.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseActionFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseActionGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseActionResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_MoveBaseResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryAction.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryActionFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryActionGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryActionResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryFeedback.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryGoal.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/_RecoveryResult.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/msg/__init__.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/srv/_CheckPath.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/srv/_CheckPoint.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/srv/_CheckPose.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/mbf_msgs/srv/__init__.py"
+  "CMakeFiles/mbf_msgs_generate_messages_py"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/mbf_msgs_generate_messages_py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

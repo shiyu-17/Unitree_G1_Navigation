@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fk/Desktop/HongTu/G1Nav2D/src
+CMAKE_SOURCE_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fk/Desktop/HongTu/G1Nav2D/build
+CMAKE_BINARY_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/build
 
 # Utility rule file for ros_map_edit_autogen.
 
@@ -54,8 +54,8 @@ CMAKE_BINARY_DIR = /home/fk/Desktop/HongTu/G1Nav2D/build
 include ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/progress.make
 
 ros_map_edit/CMakeFiles/ros_map_edit_autogen:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target ros_map_edit"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit && /usr/bin/cmake -E cmake_autogen /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/AutogenInfo.json Release
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target ros_map_edit"
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit && /usr/bin/cmake -E cmake_autogen /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/AutogenInfo.json Release
 
 ros_map_edit_autogen: ros_map_edit/CMakeFiles/ros_map_edit_autogen
 ros_map_edit_autogen: ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/build.make
@@ -68,10 +68,10 @@ ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/build: ros_map_edit_autogen
 .PHONY : ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/build
 
 ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/clean:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit && $(CMAKE_COMMAND) -P CMakeFiles/ros_map_edit_autogen.dir/cmake_clean.cmake
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit && $(CMAKE_COMMAND) -P CMakeFiles/ros_map_edit_autogen.dir/cmake_clean.cmake
 .PHONY : ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/clean
 
 ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/depend:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/fk/Desktop/HongTu/G1Nav2D/src /home/fk/Desktop/HongTu/G1Nav2D/src/ros_map_edit /home/fk/Desktop/HongTu/G1Nav2D/build /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit /home/fk/Desktop/HongTu/G1Nav2D/build/ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/unitree/Unitree_G1_Navigation/G1Nav2D/src /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/ros_map_edit /home/unitree/Unitree_G1_Navigation/G1Nav2D/build /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : ros_map_edit/CMakeFiles/ros_map_edit_autogen.dir/depend
 

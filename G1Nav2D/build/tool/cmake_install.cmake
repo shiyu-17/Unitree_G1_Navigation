@@ -1,8 +1,8 @@
-# Install script for directory: /home/fk/Desktop/HongTu/G1Nav2D/src/tool
+# Install script for directory: /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/tool
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/fk/Desktop/HongTu/G1Nav2D/install")
+  set(CMAKE_INSTALL_PREFIX "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,45 +38,45 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool/cmake" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/tool-msg-paths.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/tool-msg-paths.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/tool")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/tool")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/tool")
+  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/tool")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/tool")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/tool")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/tool.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/tool.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool/cmake" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/tool-msg-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/tool-msg-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool/cmake" TYPE FILE FILES
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/toolConfig.cmake"
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/toolConfig-version.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/toolConfig.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/toolConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/tool/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/tool" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/tool/package.xml")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/tool" TYPE PROGRAM FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/record_teaching_path.py")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/tool" TYPE PROGRAM FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/record_teaching_path.py")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/tool" TYPE PROGRAM FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/tool/catkin_generated/installspace/play_teaching_path.py")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/tool" TYPE PROGRAM FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/tool/catkin_generated/installspace/play_teaching_path.py")
 endif()
 

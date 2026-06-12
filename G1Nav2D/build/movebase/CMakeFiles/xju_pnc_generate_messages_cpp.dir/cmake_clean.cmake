@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/xju_pnc/xju_task.h"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/xju_pnc/xju_task.h"
   "CMakeFiles/xju_pnc_generate_messages_cpp"
 )
 

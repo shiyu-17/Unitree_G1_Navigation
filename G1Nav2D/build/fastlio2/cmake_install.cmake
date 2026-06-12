@@ -1,8 +1,8 @@
-# Install script for directory: /home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2
+# Install script for directory: /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/fk/Desktop/HongTu/G1Nav2D/install")
+  set(CMAKE_INSTALL_PREFIX "/home/unitree/Unitree_G1_Navigation/G1Nav2D/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -39,63 +39,63 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio/srv" TYPE FILE FILES
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamReLoc.srv"
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SaveMap.srv"
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/MapConvert.srv"
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamHold.srv"
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamStart.srv"
-    "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/srv/SlamRelocCheck.srv"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamReLoc.srv"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SaveMap.srv"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/MapConvert.srv"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamHold.srv"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamStart.srv"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/srv/SlamRelocCheck.srv"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio/cmake" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlio-msg-paths.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlio-msg-paths.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/include/fastlio")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include/fastlio")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/roseus/ros/fastlio")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/roseus/ros/fastlio")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/common-lisp/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/common-lisp/ros/fastlio")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/common-lisp/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/common-lisp/ros/fastlio")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/gennodejs/ros" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/share/gennodejs/ros/fastlio")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/gennodejs/ros" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/share/gennodejs/ros/fastlio")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio")
+  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlio.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlio.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio/cmake" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlio-msg-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio/cmake" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlio-msg-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio/cmake" TYPE FILE FILES
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlioConfig.cmake"
-    "/home/fk/Desktop/HongTu/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlioConfig-version.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlioConfig.cmake"
+    "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/fastlio2/catkin_generated/installspace/fastlioConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio" TYPE FILE FILES "/home/fk/Desktop/HongTu/G1Nav2D/src/fastlio2/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fastlio" TYPE FILE FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/fastlio2/package.xml")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/fastlio" TYPE PROGRAM FILES "/home/fk/Desktop/HongTu/G1Nav2D/build/fastlio2/catkin_generated/installspace/slam_reloc.py")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/fastlio" TYPE PROGRAM FILES "/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/fastlio2/catkin_generated/installspace/slam_reloc.py")
 endif()
 

@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/fk/Desktop/HongTu/G1Nav2D/src
+CMAKE_SOURCE_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/fk/Desktop/HongTu/G1Nav2D/build
+CMAKE_BINARY_DIR = /home/unitree/Unitree_G1_Navigation/G1Nav2D/build
 
 # Include any dependencies generated for this target.
 include movebase/CMakeFiles/costmap_clear.dir/depend.make
@@ -58,17 +58,17 @@ include movebase/CMakeFiles/costmap_clear.dir/progress.make
 include movebase/CMakeFiles/costmap_clear.dir/flags.make
 
 movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o: movebase/CMakeFiles/costmap_clear.dir/flags.make
-movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o: /home/fk/Desktop/HongTu/G1Nav2D/src/movebase/src/costmap_clear.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/movebase && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o -c /home/fk/Desktop/HongTu/G1Nav2D/src/movebase/src/costmap_clear.cpp
+movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o: /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/src/costmap_clear.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o"
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o -c /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/src/costmap_clear.cpp
 
 movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.i"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/movebase && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/fk/Desktop/HongTu/G1Nav2D/src/movebase/src/costmap_clear.cpp > CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.i
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/src/costmap_clear.cpp > CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.i
 
 movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.s"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/movebase && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/fk/Desktop/HongTu/G1Nav2D/src/movebase/src/costmap_clear.cpp -o CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.s
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase/src/costmap_clear.cpp -o CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.s
 
 # Object files for target costmap_clear
 costmap_clear_OBJECTS = \
@@ -77,57 +77,95 @@ costmap_clear_OBJECTS = \
 # External object files for target costmap_clear
 costmap_clear_EXTERNAL_OBJECTS =
 
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: movebase/CMakeFiles/costmap_clear.dir/build.make
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libcostmap_2d.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/liblayers.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libdynamic_reconfigure_config_init_mutex.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/liblaser_geometry.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libtf.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libclass_loader.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libPocoFoundation.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libdl.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroslib.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librospack.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libpython3.8.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_program_options.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libtinyxml2.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libvoxel_grid.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libtf2_ros.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libactionlib.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libmessage_filters.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroscpp.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libpthread.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_chrono.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole_log4cxx.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole_backend_interface.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/liblog4cxx.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_regex.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libxmlrpcpp.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libtf2.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroscpp_serialization.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librostime.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_date_time.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libcpp_common.so
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
-/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear: movebase/CMakeFiles/costmap_clear.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/fk/Desktop/HongTu/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable /home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear"
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/movebase && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/costmap_clear.dir/link.txt --verbose=$(VERBOSE)
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: movebase/CMakeFiles/costmap_clear.dir/src/costmap_clear.cpp.o
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: movebase/CMakeFiles/costmap_clear.dir/build.make
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/liblayers.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libdynamic_reconfigure_config_init_mutex.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/liblaser_geometry.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libtf.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libclass_loader.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libPocoFoundation.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libdl.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroslib.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librospack.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_program_options.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libtinyxml2.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libactionlib.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libmessage_filters.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroscpp.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libpthread.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_chrono.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_filesystem.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole_log4cxx.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole_backend_interface.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/liblog4cxx.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_regex.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libxmlrpcpp.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroscpp_serialization.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librostime.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_date_time.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libcpp_common.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_system.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_thread.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.0.4
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/libcostmap_2d.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libdynamic_reconfigure_config_init_mutex.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/liblaser_geometry.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libtf.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libclass_loader.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libPocoFoundation.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libdl.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroslib.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librospack.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_program_options.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libtinyxml2.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/libvoxel_grid.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/libtf2_ros.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/libtf2.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_system.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_thread.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_atomic.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.0.4
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_system.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_thread.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_atomic.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/liborocos-kdl.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libactionlib.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libmessage_filters.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroscpp.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libpthread.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_chrono.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_filesystem.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole_log4cxx.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librosconsole_backend_interface.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/liblog4cxx.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_regex.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libxmlrpcpp.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libroscpp_serialization.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/librostime.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_date_time.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /opt/ros/noetic/lib/libcpp_common.so
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_system.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libboost_thread.so.1.71.0
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.0.4
+/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear: movebase/CMakeFiles/costmap_clear.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/unitree/Unitree_G1_Navigation/G1Nav2D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear"
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/costmap_clear.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-movebase/CMakeFiles/costmap_clear.dir/build: /home/fk/Desktop/HongTu/G1Nav2D/devel/lib/xju_pnc/costmap_clear
+movebase/CMakeFiles/costmap_clear.dir/build: /home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/xju_pnc/costmap_clear
 
 .PHONY : movebase/CMakeFiles/costmap_clear.dir/build
 
 movebase/CMakeFiles/costmap_clear.dir/clean:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build/movebase && $(CMAKE_COMMAND) -P CMakeFiles/costmap_clear.dir/cmake_clean.cmake
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase && $(CMAKE_COMMAND) -P CMakeFiles/costmap_clear.dir/cmake_clean.cmake
 .PHONY : movebase/CMakeFiles/costmap_clear.dir/clean
 
 movebase/CMakeFiles/costmap_clear.dir/depend:
-	cd /home/fk/Desktop/HongTu/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/fk/Desktop/HongTu/G1Nav2D/src /home/fk/Desktop/HongTu/G1Nav2D/src/movebase /home/fk/Desktop/HongTu/G1Nav2D/build /home/fk/Desktop/HongTu/G1Nav2D/build/movebase /home/fk/Desktop/HongTu/G1Nav2D/build/movebase/CMakeFiles/costmap_clear.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/unitree/Unitree_G1_Navigation/G1Nav2D/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/unitree/Unitree_G1_Navigation/G1Nav2D/src /home/unitree/Unitree_G1_Navigation/G1Nav2D/src/movebase /home/unitree/Unitree_G1_Navigation/G1Nav2D/build /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase /home/unitree/Unitree_G1_Navigation/G1Nav2D/build/movebase/CMakeFiles/costmap_clear.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : movebase/CMakeFiles/costmap_clear.dir/depend
 

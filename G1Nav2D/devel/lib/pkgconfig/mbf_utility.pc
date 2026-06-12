@@ -1,0 +1,8 @@
+prefix=/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel
+
+Name: mbf_utility
+Description: Description of mbf_utility
+Version: 0.3.2
+Cflags: -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/move_base_flex/mbf_utility/include
+Libs: -L${prefix}/lib -lmbf_utility
+Requires: geometry_msgs roscpp tf tf2 tf2_ros tf2_geometry_msgs

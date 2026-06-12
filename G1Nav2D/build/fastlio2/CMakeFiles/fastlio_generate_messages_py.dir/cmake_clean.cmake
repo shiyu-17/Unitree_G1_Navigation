@@ -1,11 +1,11 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_MapConvert.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SaveMap.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamHold.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamReLoc.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamRelocCheck.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamStart.py"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/__init__.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_MapConvert.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SaveMap.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamHold.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamReLoc.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamRelocCheck.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/_SlamStart.py"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/python3/dist-packages/fastlio/srv/__init__.py"
   "CMakeFiles/fastlio_generate_messages_py"
 )
 

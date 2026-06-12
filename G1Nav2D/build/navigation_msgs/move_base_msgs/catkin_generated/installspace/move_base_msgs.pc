@@ -1,0 +1,8 @@
+prefix=/home/unitree/Unitree_G1_Navigation/G1Nav2D/install
+
+Name: move_base_msgs
+Description: Description of move_base_msgs
+Version: 1.14.2
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: actionlib_msgs geometry_msgs message_runtime

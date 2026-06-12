@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/livox2velodyne"
-  "/home/fk/Desktop/HongTu/G1Nav2D/devel/lib/tool/livox2velodyne.pdb"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/livox2velodyne"
+  "/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/lib/tool/livox2velodyne.pdb"
   "CMakeFiles/livox2velodyne.dir/src/livox2velodyne.cpp.o"
 )
 

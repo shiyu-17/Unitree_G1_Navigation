@@ -1,0 +1,8 @@
+prefix=/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel
+
+Name: costmap_converter
+Description: Description of costmap_converter
+Version: 0.0.13
+Cflags: -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/devel/include -I/home/unitree/Unitree_G1_Navigation/G1Nav2D/src/costmap_converter/include
+Libs: -L${prefix}/lib -lcostmap_converter
+Requires: geometry_msgs pluginlib roscpp std_msgs message_runtime dynamic_reconfigure costmap_2d

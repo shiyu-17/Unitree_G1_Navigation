@@ -1,0 +1,188 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+NAV_WS="${ROOT_DIR}/G1Nav2D"
+NAV_LAUNCH="${NAV_WS}/src/fastlio2/launch/navigation.launch"
+G1_CONTROL="${ROOT_DIR}/unitree_sdk2_python/example/g1/high_level/g1_control.py"
+LOCALIZER_BIN="${NAV_WS}/devel/lib/fastlio/localizer_node"
+LIVOX_BIN="${NAV_WS}/devel/lib/livox_ros_driver2/livox_ros_driver2_node"
+
+ROBOT_IP="${ROBOT_IP:-192.168.1.103}"
+ROS_MASTER_PORT="${ROS_MASTER_PORT:-11311}"
+NETWORK_INTERFACE="${1:-${NETWORK_INTERFACE:-eth1}}"
+LIVOX_CONFIG="${LIVOX_CONFIG:-${NAV_WS}/src/livox_ros_driver2-master/config/MID360_config.json}"
+LIVOX_LIDAR_IP="${LIVOX_LIDAR_IP:-}"
+LIVOX_HOST_IP="${LIVOX_HOST_IP:-}"
+LIVOX_HOST_PREFIX="${LIVOX_HOST_PREFIX:-24}"
+LIVOX_INTERFACE="${LIVOX_INTERFACE:-}"
+
+export ROS_MASTER_URI="http://${ROBOT_IP}:${ROS_MASTER_PORT}"
+export ROS_IP="${ROBOT_IP}"
+unset ROS_HOSTNAME
+
+if [[ -f /opt/ros/noetic/setup.bash ]]; then
+    source /opt/ros/noetic/setup.bash
+fi
+source "${NAV_WS}/devel/setup.bash"
+
+# Allow running the SDK example directly from this checkout even if it was not installed with pip.
+export PYTHONPATH="${ROOT_DIR}/unitree_sdk2_python:${PYTHONPATH:-}"
+
+load_livox_addresses_from_config() {
+    if [[ ! -f "${LIVOX_CONFIG}" ]]; then
+        return 1
+    fi
+
+    local parsed
+    parsed="$(python3 - "${LIVOX_CONFIG}" <<'PY'
+import json
+import sys
+
+cfg_path = sys.argv[1]
+try:
+    with open(cfg_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    mid = data.get("MID360", {})
+    host = mid.get("host_net_info", {})
+    lidar_list = data.get("lidar_configs", [])
+    lidar_ip = ""
+    if isinstance(lidar_list, list) and lidar_list:
+        lidar_ip = str(lidar_list[0].get("ip", "")).strip()
+    host_ip = str(host.get("cmd_data_ip", "")).strip()
+    print(f"{lidar_ip} {host_ip}")
+except Exception:
+    print(" ")
+PY
+)"
+
+    local parsed_lidar parsed_host
+    parsed_lidar="$(awk '{print $1}' <<< "${parsed}")"
+    parsed_host="$(awk '{print $2}' <<< "${parsed}")"
+
+    if [[ -z "${LIVOX_LIDAR_IP}" && -n "${parsed_lidar}" ]]; then
+        LIVOX_LIDAR_IP="${parsed_lidar}"
+    fi
+    if [[ -z "${LIVOX_HOST_IP}" && -n "${parsed_host}" ]]; then
+        LIVOX_HOST_IP="${parsed_host}"
+    fi
+    return 0
+}
+
+validate_binary_arch() {
+    local bin_path="$1"
+    if [[ ! -x "${bin_path}" ]]; then
+        echo "可执行文件不存在或不可执行: ${bin_path}"
+        return 1
+    fi
+
+    local host_arch
+    host_arch="$(uname -m)"
+    local info
+    info="$(file "${bin_path}")"
+
+    if [[ "${host_arch}" == "aarch64" && "${info}" == *"x86-64"* ]]; then
+        echo "架构不匹配: ${bin_path} 仍是 x86-64，请重新编译。"
+        echo "建议执行:"
+        echo "  source /opt/ros/noetic/setup.bash"
+        echo "  catkin_make -C ${NAV_WS} -DCATKIN_WHITELIST_PACKAGES='livox_ros_driver2;fastlio' -DROS_EDITION=ROS1"
+        return 1
+    fi
+}
+
+detect_livox_interface() {
+    if [[ -n "${LIVOX_INTERFACE}" ]]; then
+        echo "${LIVOX_INTERFACE}"
+        return 0
+    fi
+
+    local route_line
+    route_line="$(ip -4 route get "${LIVOX_LIDAR_IP}" 2>/dev/null || true)"
+    local detected_iface
+    detected_iface="$(awk '{for (i=1; i<=NF; i++) if ($i=="dev") {print $(i+1); exit}}' <<< "${route_line}")"
+    if [[ -n "${detected_iface}" ]]; then
+        echo "${detected_iface}"
+        return 0
+    fi
+
+    echo "${NETWORK_INTERFACE}"
+}
+
+iface_has_ip() {
+    local iface="$1"
+    local ip_addr="$2"
+    ip -4 addr show dev "${iface}" 2>/dev/null | awk '/inet / {print $2}' | awk -F/ '{print $1}' | awk -v target="${ip_addr}" '$0==target {found=1} END{exit(found?0:1)}'
+}
+
+ensure_livox_host_ip() {
+    local iface="$1"
+    if iface_has_ip "${iface}" "${LIVOX_HOST_IP}"; then
+        return 0
+    fi
+
+    echo "检测到 ${iface} 未配置 Livox 主机地址 ${LIVOX_HOST_IP}，尝试自动添加..."
+    if [[ "${EUID}" -ne 0 ]]; then
+        echo "当前不是 root，无法自动配置网卡。请先手动执行:"
+        echo "  sudo ip addr add ${LIVOX_HOST_IP}/${LIVOX_HOST_PREFIX} dev ${iface}"
+        return 1
+    fi
+
+    ip addr add "${LIVOX_HOST_IP}/${LIVOX_HOST_PREFIX}" dev "${iface}" 2>/dev/null || true
+    if ! iface_has_ip "${iface}" "${LIVOX_HOST_IP}"; then
+        echo "自动添加 ${LIVOX_HOST_IP} 失败，请手动检查网卡 ${iface}。"
+        return 1
+    fi
+}
+
+cleanup() {
+    local exit_code=$?
+    trap - INT TERM EXIT
+    if [[ -n "${CONTROL_PID:-}" ]] && kill -0 "${CONTROL_PID}" 2>/dev/null; then
+        kill "${CONTROL_PID}" 2>/dev/null || true
+    fi
+    if [[ -n "${NAV_PID:-}" ]] && kill -0 "${NAV_PID}" 2>/dev/null; then
+        kill "${NAV_PID}" 2>/dev/null || true
+    fi
+    wait 2>/dev/null || true
+    exit "${exit_code}"
+}
+trap cleanup INT TERM EXIT
+
+load_livox_addresses_from_config || true
+LIVOX_LIDAR_IP="${LIVOX_LIDAR_IP:-192.168.123.120}"
+LIVOX_HOST_IP="${LIVOX_HOST_IP:-192.168.123.222}"
+
+validate_binary_arch "${LOCALIZER_BIN}"
+validate_binary_arch "${LIVOX_BIN}"
+
+LIVOX_INTERFACE="$(detect_livox_interface)"
+ensure_livox_host_ip "${LIVOX_INTERFACE}"
+
+echo "ROS_MASTER_URI=${ROS_MASTER_URI}"
+echo "ROS_IP=${ROS_IP}"
+echo "LIVOX_CONFIG=${LIVOX_CONFIG}"
+echo "LIVOX_LIDAR_IP=${LIVOX_LIDAR_IP}"
+echo "LIVOX_INTERFACE=${LIVOX_INTERFACE}"
+echo "LIVOX_HOST_IP=${LIVOX_HOST_IP}"
+echo "启动导航: ${NAV_LAUNCH} rviz:=false"
+roslaunch "${NAV_LAUNCH}" rviz:=false &
+NAV_PID=$!
+
+echo "等待 ROS master 可用..."
+for _ in {1..30}; do
+    if rostopic list >/dev/null 2>&1; then
+        break
+    fi
+    sleep 1
+done
+
+if ! rostopic list >/dev/null 2>&1; then
+    echo "ROS master 未在 30 秒内可用，请检查导航 launch 输出。"
+    exit 1
+fi
+
+echo "启动 G1 控制: ${G1_CONTROL} ${NETWORK_INTERFACE}"
+python3 "${G1_CONTROL}" "${NETWORK_INTERFACE}" &
+CONTROL_PID=$!
+
+wait -n "${NAV_PID}" "${CONTROL_PID}"
