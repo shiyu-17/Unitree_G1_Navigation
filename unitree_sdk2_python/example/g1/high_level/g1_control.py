@@ -24,7 +24,7 @@ class CmdVelController:
         self.goal_pose = None
         self.goal_cancelled = False
         self.base_frame = rospy.get_param("~base_frame", "base_link")
-        self.goal_stop_xy_tolerance = rospy.get_param("~goal_stop_xy_tolerance", 0.25)
+        self.goal_stop_xy_tolerance = rospy.get_param("~goal_stop_xy_tolerance", 0.35)
         self.goal_stop_yaw_tolerance = rospy.get_param("~goal_stop_yaw_tolerance", 0.55)
         self.tf_listener = tf.TransformListener()
         self.cancel_pub = rospy.Publisher("/move_base/cancel", GoalID, queue_size=1)

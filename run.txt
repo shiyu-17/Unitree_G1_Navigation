@@ -1,0 +1,14 @@
+cd Unitree_G1_Navigation
+source G1Nav2D/devel/setup.bash
+bash navigation.sh
+
+
+bash ./run_local_rviz.sh 
+
+
+source G1Nav2D/devel/setup.bash 
+bash camera_open.sh
+
+
+source G1Nav2D/devel/setup.bash 
+python task_state_machine.py

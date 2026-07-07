@@ -1,0 +1,33 @@
+{
+  "device": {
+    "name": "Intel RealSense D455",
+    "serial": "254922307613"
+  },
+  "profile": {
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "color_format": "bgr8",
+    "depth_format": "z16",
+    "alignment": "depth_to_color"
+  },
+  "tum_depth_factor": 5000.0,
+  "realsense_depth_scale_meters_per_unit": 0.0010000000474974513,
+  "aligned_depth_meters": "depth_png_value / tum_depth_factor",
+  "color_intrinsics_for_aligned_depth": {
+    "width": 640,
+    "height": 480,
+    "fx": 386.8175048828125,
+    "fy": 386.23004150390625,
+    "ppx": 314.014404296875,
+    "ppy": 237.85708618164062,
+    "model": "distortion.inverse_brown_conrady",
+    "coeffs": [
+      -0.05443614721298218,
+      0.0593201108276844,
+      -0.0006466767517849803,
+      0.0003662599774543196,
+      -0.018798664212226868
+    ]
+  }
+}

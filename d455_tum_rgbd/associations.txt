@@ -1,0 +1,2 @@
+# rgb_timestamp rgb_filename depth_timestamp depth_filename
+1781599560.263473 rgb/1781599560.263473.png 1781599560.263473 depth/1781599560.263473.png

@@ -1,0 +1,7 @@
+{
+  "text": "你好，这是从服务器 A 发来的文本。",
+  "source": "server-A",
+  "meta": {
+    "task": "text-transfer"
+  }
+}
